@@ -1,2 +1,8 @@
-node_modules
-dist.vite/
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Vite cache
+.vite/
