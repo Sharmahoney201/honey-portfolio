@@ -218,7 +218,7 @@ I'm always open to connecting with developers, exploring interesting projects, d
 - 📧 **Email:** [Sharmahoney3039@gmail.com](mailto:Sharmahoney3039@gmail.com)
 - 💼 **LinkedIn:** [Honey Sharma](https://linkedin.com/in/honey-sharma-14267b286)
 - 💻 **GitHub:** [Sharmahoney201](https://github.com/Sharmahoney201)
-- 🌐 **Portfolio:** [Visit Website](YOUR-VERCEL-URL)
+- 🌐 **Portfolio:** [Portfolio](https://portfolio.honeysharma.me/)
 
 ---
 
