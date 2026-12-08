@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://honey-portfolio-xi.vercel.app/"><strong>🌐 Visit Live Portfolio</strong></a>
+  <a href="https://portfolio.honeysharma.me/"><strong>🌐 Visit Live Portfolio</strong></a>
   &nbsp; • &nbsp;
   <a href="https://github.com/Sharmahoney201"><strong>GitHub Profile</strong></a>
   &nbsp; • &nbsp;
